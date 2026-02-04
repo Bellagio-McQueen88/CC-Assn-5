@@ -1,0 +1,13 @@
+# This file specifies files that are *not* uploaded to Google Cloud
+# using gcloud. It follows the same syntax as .gitignore
+
+.gcloudignore
+.git
+.gitignore
+node_modules/
+src/
+public/
+package.json
+package-lock.json
+README.md
+.env
